@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+            <link rel="stylesheet" href="style.css">   
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <div class="sidebar">
+            <h4>Student Profile</h4>
+            <div class="student-profile">
+                <div class="profile-image">
+                    <img src="download.jpg" alt="Student Photo">
+                </div>
+                <div class="profile-info">
+                    <h3>Student Name</h3>
+                    <p>Roll Number</p>
+                </div>
+            </div>
+            <div class="menu">
+                 <button onclick="showPage('profile')">Profile</button>
+
+                 <button onclick="showPage('attendance')">My Attendance</button>
+
+                 <button onclick="showPage('leave')">Leave Form</button>
+
+                 <button onclick="showPage('issues')">Attendance Issues</button>
+
+                 <button onclick="showPage('od')">OD</button>
+            </div>
+
+
+        </div>
+
+        <div class="main-content">
+            <div class="notification">
+                <button>🔔</button>
+            </div>
+            <h2>Welcome Student</h2>
+            
+            <div id="profile" class="content-page">
+
+                <h2>Student Details</h2>
+
+                
+                <div class="student-details"  id="student-details">
+
+                    <p>Name: <span id="student-name">Student Name</span></p>
+
+                    <p>Register Number: <span id="student-register">123456</span></p>
+
+                    <p>Mail ID: <span id="student-email">student@gmail.com</span></p>
+
+                    <p>Date of Birth: <span id="student-dob">01-01-2006</span></p>
+
+                    <p>Department: <span id="student-department">AI & DS</span></p>
+
+                    <p>Class Advisor: <span id="student-advisor">Advisor Name</span></p>
+
+                </div>
+
+
+                <button onclick="editProfile()">Edit Profile</button>
+
+                <div id="edit-profile-form" class="edit-profile-form">
+
+                    <h3>Edit Student Details</h3>
+
+                    <label>Student Name</label>
+                    <input type="text" id="edit-name">
+
+                    <label>Register Number</label>
+                    <input type="text" id="edit-register">
+                
+                    <label>Mail ID</label>
+                    <input type="email" id="edit-email">
+
+                    <label>Date of Birth</label>
+                    <input type="date" id="edit-dob">
+
+                    <label>Department</label>
+                    <input type="text" id="edit-department">
+
+                    <label>Class Advisor</label>
+                    <input type="text" id="edit-advisor">
+
+                    <button onclick="saveProfile()">Save Changes</button>
+                    <button onclick="cancelEdit()">Cancel</button>
+
+                </div>
+
+            </div>
+
+
+            <div id="edit-profile-form" class="edit-profile-form">
+
+                <h3>Edit Student Details</h3>
+
+                <label>Student Name</label>
+                <input type="text" id="edit-name">
+
+                <label>Register Number</label>
+                <input type="text" id="edit-register">
+
+                <label>Mail ID</label>
+                <input type="email" id="edit-email">
+
+                <label>Date of Birth</label>
+                <input type="date" id="edit-dob">
+
+                <label>Department</label>
+                <input type="text" id="edit-department">
+
+                <label>Class Advisor</label>
+                <input type="text" id="edit-advisor">
+
+                <button onclick="saveProfile()">Save Changes</button>
+                <button onclick="cancelEdit()">Cancel</button>
+
+            </div>
+
+
+            <div id="attendance" class="content-page">
+                <h2>My Attendance</h2>
+                <div class="month-select">
+                    <label for="month">Select Month:</label>
+
+                    <select id="month">
+                        <option value="january">January </option>
+                        <option value="february">February </option>
+                        <option value="march">March </option>
+                        <option value="april">April </option>
+                        <option value="may">May </option>
+                        <option value="june">June </option>
+                        <option value="july">July </option>
+                        <option value="august">August </option>
+                        <option value="september">September </option>
+                        <option value="october">October </option>
+                        <option value="november">November </option>
+                        <option value="december">December </option>
+                    </select>
+                </div>
+
+                <div class="attendance-summary">
+
+                    <div class="summary-card present">
+                        <h3>Present</h3>
+                        <h2>20</h2>
+                    </div>
+
+                    <div class="summary-card absent">
+                        <h3>Absent</h3>
+                        <h2>4</h2>
+                    </div>
+
+                    <div class="summary-card percentage">
+                        <h3>Attendance Percentage</h3>
+                        <h2>83.3%</h2>
+                    </div>
+
+                </div>
+
+                <table>
+                    <tr>
+                        <th>Date</th>
+                        <th>Day</th>
+                        <th>Status</th>
+                    </tr>
+
+                    <tr>
+                        <td>01-12-2026</td>
+                        <td>Monday</td>
+                        <td>Present</td>
+                    </tr>
+
+                    <tr>
+                        <td>02-12-2026</td>
+                        <td>Tuesday</td>
+                        <td>Absent</td>
+                    </tr>
+
+                    <tr>
+                        <td>03-12-2026</td>
+                        <td>Wednesday</td>
+                        <td>Present</td>
+                    </tr>
+
+                </table>
+            </div>
+
+            <div id="leave" class="content-page">
+                <h2>Leave Form</h2>
+            </div>
+
+            <div id="issues" class="content-page">
+                <h2>Attendance Issues</h2>
+            </div>
+
+            <div id="od" class="content-page">
+                <h2>OD Details</h2>
+            </div>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
