@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Attendance Management </title>
+        <link rel="stylesheet" href="D:\student login2\login page\style.css">      
+    </head>
+    <script src="D:\student login2\login page\script.js"></script>
+    <body>
+        <div class="header">
+            <h1>Attendance Management System</h1>
+            <h2>Welcome</h2>
+        </div>
+         <div class="button1">
+            <button onclick="showStudent()">Student Login</button>
+        </div>
+        <div class="button2">
+            <button onclick="showStaff()">Staff Login</button>
+        </div>
+       <div class="login-container">
+              
+             <section class="student-login">
+                 <h2>Student Login</h2>
+                 <p>Welcome student</p>
+                 <form action="/student-login" method="post">
+                     <input type="text" name="student_id" placeholder="Student ID" required><br><br>
+                     <input type="text" name="username" placeholder="Username" required><br><br>
+                     <input type="password" name="password" placeholder="Password" required><br><br>
+                     <input type="submit" value="Login">
+                 </form>
+                  <button class="back-button" onclick="goHome()">Back</button>
+             </section>
+             <section class="staff-login">
+                  <h2>Staff Login</h2>
+                  <p>Welcome staff</p>
+                  <form action="/staff-login" method="post">
+                      <input type="text" name="staff_id" placeholder="Staff ID" required><br><br>
+                     <input type="text" name="username" placeholder="Username" required><br><br>
+                     <input type="password" name="password" placeholder="Password" required><br><br>
+                      <input type="submit" value="Login">
+                  </form>
+                  <button class="back-button" onclick="goHome()">Back</button>
+              </section>
+        </div>           
+       
+    </body>
+</html>

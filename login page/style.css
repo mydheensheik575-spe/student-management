@@ -1,0 +1,107 @@
+
+            title{
+                color : rgb(244, 246, 242);
+            }
+            .header{
+                background-color: rgb(43, 132, 241);
+                width: 500px;
+                padding: 20px;
+                margin: auto;
+                text-align: center;
+                border: 2px solid black;
+                border-radius: 10px;
+            }
+            h1{
+               color : rgb(247, 246, 249);
+               text-align:center;
+            }
+            h2{
+                color:black;
+                text-align:center;
+            }
+            body{
+                background-color:rgb(240, 231, 231);
+                font-family: Arial, sans-serif;
+                margin: 0;
+                align-items:center;
+                justify-content: center;
+                display: flex;
+                min-height:100vh;
+                flex-direction: column;
+                
+            }
+            button{
+                background-color:rgb(20, 158, 218);
+                text-align:center;
+                color:white;
+            }
+            .button1,.button2 {
+                margin: 10px;
+            }
+            .button1 button,
+            .button2 button {
+                width: 200px;
+                padding: 12px;
+                border: none;
+                border-radius: 8px;
+                background-color: #0077ff;
+                color: white;
+                font-size: 16px;
+                cursor: pointer;
+                transition: 0.3s;
+            }
+            
+
+            .login-container{
+                display: flex;
+               
+                width: 100%;
+                align-items: center;
+                justify-content: center;
+            }
+            .brand-panel, .student-login, .staff-login{
+                
+                padding: 30px;
+                border-radius: 15px;
+                background-color: rgb(255, 255, 255, 0.08);
+                color: white;
+                padding: 30px;
+                border-radius: 15px;
+                border: 1px solid rgba(0,0,0,0.15);
+                box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+            }
+            .staff-login, .student-login{
+                background-color: rgb(143, 183, 230);
+                padding: 30px;
+                border-radius: 15px;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                display: none;
+                width: 350px;
+                max-width: calc(100% - 40px);
+                box-sizing: border-box;
+
+            }
+            input{
+                padding: 10px;
+                border-radius: 6px;
+                border: 1px solid gray;
+            }
+            input[type="submit"],.back-button{
+                background-color: rgb(20, 60, 218);
+                color: white;
+                border: none;
+                cursor: pointer;
+            }
+            .back-button{
+                  margin-top: 10px;
+                  padding: 6px 15px;
+                  font-size: 13px;
+                  width: auto;
+                  background-color: rgb(20, 60, 218);
+                  color: white;
+                  border: 1px solid #00f3ff;
+                  border-radius: 6px;
+                  cursor: pointer;
+            }
+                
+      
